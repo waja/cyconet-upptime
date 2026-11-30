@@ -1,7 +1,7 @@
 url: https://$CONTAINER_HOST/ui/
 status: up
 code: 200
-responseTime: 644
-lastUpdated: 2026-11-29T03:24:54.020Z
+responseTime: 569
+lastUpdated: 2026-11-30T03:52:53.700Z
 startTime: 2021-04-28T20:41:11.000Z
 generator: Upptime <https://github.com/upptime/upptime>
