@@ -1,7 +1,7 @@
 url: https://$METRICS_HOST
 status: up
 code: 200
-responseTime: 1510
-lastUpdated: 2026-11-29T03:24:53.341Z
+responseTime: 1337
+lastUpdated: 2026-11-30T03:52:53.095Z
 startTime: 2021-04-28T20:41:10.000Z
 generator: Upptime <https://github.com/upptime/upptime>
