@@ -1,7 +1,7 @@
 url: https://$GITLAB_HOST
 status: up
 code: 200
-responseTime: 1619
-lastUpdated: 2026-11-30T03:53:18.517Z
+responseTime: 1603
+lastUpdated: 2026-12-01T11:24:59.666Z
 startTime: 2021-04-28T20:41:13.000Z
 generator: Upptime <https://github.com/upptime/upptime>
