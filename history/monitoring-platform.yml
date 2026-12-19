@@ -1,7 +1,7 @@
 url: https://$BB_HOST/icinga/
 status: down
 code: 404
-responseTime: 313
-lastUpdated: 2026-12-18T01:53:15.883Z
+responseTime: 370
+lastUpdated: 2026-12-19T01:49:36.896Z
 startTime: 2021-04-28T20:41:07.000Z
 generator: Upptime <https://github.com/upptime/upptime>
