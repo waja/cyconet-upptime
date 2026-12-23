@@ -1,7 +1,7 @@
 url: https://$NEXTCLOUD_HOST
 status: up
 code: 200
-responseTime: 1315
-lastUpdated: 2026-12-22T03:38:43.787Z
+responseTime: 1295
+lastUpdated: 2026-12-23T03:00:51.176Z
 startTime: 2021-04-28T20:41:09.000Z
 generator: Upptime <https://github.com/upptime/upptime>
