@@ -113,7 +113,7 @@
     "timeDay": 318,
     "timeWeek": 408,
     "timeMonth": 414,
-    "timeYear": 538,
+    "timeYear": 537,
     "dailyMinutesDown": {
       "2026-11-06": 442
     }
@@ -123,15 +123,15 @@
     "url": "$MAIL_HOST",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp",
-    "status": "up",
-    "uptime": "80.65%",
-    "uptimeDay": "55.04%",
-    "uptimeWeek": "81.75%",
-    "uptimeMonth": "84.67%",
+    "status": "down",
+    "uptime": "80.66%",
+    "uptimeDay": "72.45%",
+    "uptimeWeek": "85.03%",
+    "uptimeMonth": "84.64%",
     "uptimeYear": "97.62%",
     "time": 129,
-    "timeDay": 137,
-    "timeWeek": 135,
+    "timeDay": 143,
+    "timeWeek": 134,
     "timeMonth": 130,
     "timeYear": 129,
     "dailyMinutesDown": {
@@ -165,7 +165,8 @@
       "2026-12-23": 181,
       "2026-12-22": 7,
       "2026-12-26": 265,
-      "2026-12-27": 383
+      "2026-12-27": 389,
+      "2026-12-28": 7
     }
   },
   {
@@ -174,7 +175,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-imap",
     "status": "up",
-    "uptime": "81.06%",
+    "uptime": "81.07%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -194,7 +195,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-submission",
     "status": "up",
-    "uptime": "81.04%",
+    "uptime": "81.05%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -215,7 +216,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/$bb_host.ico",
     "slug": "monitoring-platform",
     "status": "down",
-    "uptime": "75.00%",
+    "uptime": "75.01%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -266,7 +267,7 @@
     "timeDay": 1031,
     "timeWeek": 1214,
     "timeMonth": 1250,
-    "timeYear": 1168,
+    "timeYear": 1169,
     "dailyMinutesDown": {
       "2026-11-06": 440,
       "2026-11-16": 597
@@ -287,7 +288,7 @@
     "timeDay": 390,
     "timeWeek": 504,
     "timeMonth": 514,
-    "timeYear": 435,
+    "timeYear": 436,
     "dailyMinutesDown": {}
   },
   {
@@ -296,7 +297,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/$paste_host.ico",
     "slug": "paste-system",
     "status": "down",
-    "uptime": "77.23%",
+    "uptime": "77.21%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -307,7 +308,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 535,
+      "2026-12-28": 8,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -670,8 +672,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -689,7 +690,7 @@
     "timeDay": 506,
     "timeWeek": 560,
     "timeMonth": 580,
-    "timeYear": 567,
+    "timeYear": 568,
     "dailyMinutesDown": {
       "2026-08-19": 729
     }
@@ -709,7 +710,7 @@
     "timeDay": 1057,
     "timeWeek": 1519,
     "timeMonth": 1584,
-    "timeYear": 1580,
+    "timeYear": 1581,
     "dailyMinutesDown": {
       "2026-01-10": 16,
       "2026-03-26": 35,
@@ -733,7 +734,7 @@
     "timeDay": 97,
     "timeWeek": 125,
     "timeMonth": 128,
-    "timeYear": 129,
+    "timeYear": 130,
     "dailyMinutesDown": {}
   },
   {
@@ -742,7 +743,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/$shared_host.ico",
     "slug": "shared-hosting",
     "status": "down",
-    "uptime": "71.01%",
+    "uptime": "71.02%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -801,7 +802,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "oracle-cloud-31-alma-linux-9",
     "status": "down",
-    "uptime": "54.40%",
+    "uptime": "54.37%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -812,7 +813,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 535,
+      "2026-12-28": 8,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -1175,8 +1177,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -1203,11 +1204,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "oracle-cloud-33-oracle-linux-8",
     "status": "down",
-    "uptime": "89.24%",
+    "uptime": "89.19%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "64.26%",
+    "uptimeYear": "64.09%",
     "time": 118,
     "timeDay": 0,
     "timeWeek": 0,
@@ -1215,7 +1216,8 @@
     "timeYear": 118,
     "dailyMinutesDown": {
       "2026-04-20": 44,
-      "2026-12-27": 535,
+      "2026-12-28": 8,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -1355,18 +1357,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "oracle-cloud-34-ubuntu-22-04-lts-arm64",
     "status": "down",
-    "uptime": "85.96%",
+    "uptime": "85.92%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "64.29%",
+    "uptimeYear": "64.12%",
     "time": 117,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 117,
     "dailyMinutesDown": {
-      "2026-12-27": 535,
+      "2026-12-28": 8,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
